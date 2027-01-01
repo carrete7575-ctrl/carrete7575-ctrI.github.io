@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.carrete7575_ctrl.twa",
+      "sha256_cert_fingerprints": [
+        "E6:8E:54:65:FD:72:B5:B6:9F:61:84:F3:46:8E:B6:E3:90:F5:43:59:88:D1:95:58:08:47:3C:BF:9E:88:27:77"
+      ]
+    }
+  }
+]
