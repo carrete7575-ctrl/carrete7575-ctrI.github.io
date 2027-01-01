@@ -1,11 +1,15 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.carrete7575_ctrl.twa",
       "sha256_cert_fingerprints": [
-        "E6:8E:54:65:FD:72:B5:B6:9F:61:84:F3:46:8E:B6:E3:90:F5:43:59:88:D1:95:58:08:47:3C:BF:9E:88:27:77"
+        "61:AB:BA:63:E0:6F:B7:B1:55:55:53:8E:C9:E2:85:70:56:AC:1C:12:D0:72:8A:4E:4C:6C:DB:83:E4:F9:9E:FA",
+        "E6:8E:54:65:FD:72:B5:B6:9F:61:84:F3:A6:8E:B6:E3:90:F5:43:59:88:D1:95:58:08:47:3C:BF:9E:88:27:77",
+        "00:19:8A:5A:03:06:98:1E:71:87:6D:D2:C9:C9:C4:D1:9F:37:C7:CE:F2:2E:2C:2B:37:FE:D9:06:56:A9:E9:44"
       ]
     }
   }
